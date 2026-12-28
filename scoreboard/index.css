@@ -1,0 +1,105 @@
+@font-face {
+    font-family: digital;
+    src: url("digital.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    background-color: #1B244A;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Main scoreboard container */
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 800px;
+    margin: 100px auto;
+    text-align: center;
+}
+
+/* HOME and GUEST headings */
+h3 {
+    color: #EEEEEE;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* Black scoreboard displays */
+.counter-box {
+    font-family: digital, sans-serif;
+    background-color: #080001;
+    color: #F94F6D;
+
+    font-size: 90px;
+    text-align: center;
+
+    width: 155px;
+    height: 120px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+/* Container for +1, +2, +3 buttons */
+.count-btns {
+    display: flex;
+    justify-content: space-between;
+    gap: 9px;
+}
+
+/* Individual scoring buttons */
+.count-btns button {
+    font-family: digital, sans-serif;
+    font-size: 18px;
+
+    background: transparent;
+    color: #9AABD8;
+
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+    width: 45px;
+    height: 45px;
+
+    cursor: pointer;
+}
+
+/* Button hover effect */
+.count-btns button:hover {
+    background-color: #9AABD8;
+    color: #1B244A;
+}
+
+/* New Game button */
+.reset-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+#reset-btn {
+    font-family: digital, sans-serif;
+    font-size: 18px;
+
+    background: transparent;
+    color: #9AABD8;
+
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+#reset-btn:hover {
+    background-color: #9AABD8;
+    color: #1B244A;
+}

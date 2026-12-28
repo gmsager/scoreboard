@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <h3>HOME</h3>
+                <div class="counter-box">
+                    <h2 id="home-count-el">0</h2>
+                </div>
+                <div class="count-btns">
+                    <button id="add-1-home" onclick="addOneHome()">+1</button>
+                    <button id="add-2-home" onclick="addTwoHome()">+2</button>
+                    <button id="add-3-home" onclick="addThreeHome()">+3</button>
+                </div>
+            </div>
+            <div>
+                <h3>GUEST</h3>
+                <div class="counter-box">
+                    <h2 id="away-count-el">0</h2>
+                </div>
+                <div class="count-btns">
+                    <button id="add-1-away" onclick="addOneAway()">+1</button>
+                    <button id="add-2-away" onclick="addTwoAway()">+2</button>
+                    <button id="add-3-away" onclick="addThreeAway()">+3</button>
+                </div>
+            </div>
+        </div>
+            <div class ="reset-container">
+                <button id="reset-btn" onclick="newGame()">New Game</button>
+            </div>
+        <script src="index.js"></script>
+    </body>
+</html>
